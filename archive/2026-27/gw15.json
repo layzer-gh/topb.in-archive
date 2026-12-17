@@ -3086,7 +3086,7 @@
   461102
  ],
  "actuals": {
-  "checkedAt": "2026-12-15T12:20:28.805Z",
+  "checkedAt": "2026-12-15T12:18:20.458Z",
   "avgScore": 55,
   "highest": 145,
   "mostCap": 223094,
@@ -3166,7 +3166,7 @@
    }
   ],
   "crowdWeek": {
-   "managers": 11424221,
+   "managers": 11424211,
    "chips": {
     "tripleCaptain": 100004,
     "benchBoost": 228505,
